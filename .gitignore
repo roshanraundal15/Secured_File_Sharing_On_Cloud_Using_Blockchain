@@ -1,0 +1,5 @@
+# Secret keys: keep these on your own computer only
+.env
+.env.*
+!.env.example
+credentials.json
